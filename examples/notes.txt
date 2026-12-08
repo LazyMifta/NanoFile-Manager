@@ -1,0 +1,4 @@
+Meeting notes
+- test copy
+- test move
+- test trash and restore

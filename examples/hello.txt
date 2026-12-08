@@ -1,0 +1,2 @@
+Hello from NanoFile Manager!
+This is a small example file.
